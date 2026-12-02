@@ -450,7 +450,7 @@ Like a hound's. Like a man at a feast who hears his own name said in another roo
 
 Nobody answered. Nobody had to. They had all been at the pool.
 
-"*Her share*." The furnace eyes narrowed. "*We drank ours. Every drop. Orrin drank the dregs. But Hes stood there with her cup in her hands and wouldn't, and then she was gone, and the cup was gone, and nobody ever asked what she did with what was in it.*" He breathed in again. Slowly. "*It's out there. I can smell it through the crack. Under the blood. Old room. Sealed up. Nine hundred years of it, and nobody's had a sip.*"
+"*The last cup*." The furnace eyes narrowed. "*We drank ours. Every drop. Orrin drank the dregs. Hes knelt there with her hands cupped and poured hers* back*, the little fool, and then the brown Listener boy dipped a cup from the rim when he thought nobody was looking, and sealed it, and gave it to her.*" He breathed in again. Slowly. "*It's out there. I can smell it through the crack. Under the blood. Old room. Sealed up. Nine hundred years of it, and nobody's had a sip.*"
 
 "*Maybe she poured it out*," said Ysenne. From the glass. Bored.
 
