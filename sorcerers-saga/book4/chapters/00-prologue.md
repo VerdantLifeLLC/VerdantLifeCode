@@ -442,6 +442,24 @@ He smiled at his sister.
 
 "*An heir, Rosie*," he said. "*Wouldn't that be nice?*"
 
+Then his head came up.
+
+Like a hound's. Like a man at a feast who hears his own name said in another room. He stood very still in the middle of the hall with his great gold face turned west, and his nostrils widened, and he breathed in.
+
+"*Hes never drank hers*," he said.
+
+Nobody answered. Nobody had to. They had all been at the pool.
+
+"*Her share*." The furnace eyes narrowed. "*We drank ours. Every drop. Orrin drank the dregs. But Hes stood there with her cup in her hands and wouldn't, and then she was gone, and the cup was gone, and nobody ever asked what she did with what was in it.*" He breathed in again. Slowly. "*It's out there. I can smell it through the crack. Under the blood. Old room. Sealed up. Nine hundred years of it, and nobody's had a sip.*"
+
+"*Maybe she poured it out*," said Ysenne. From the glass. Bored.
+
+"*Hes never wasted anything in her life*," said Oszric. "*She saved the peel off apples.*" He turned. His smile came back, slow and warm and golden. "*Somebody still has it, Ysy. Somebody in that little world is sitting on a jar of what we are.*"
+
+He laughed. Softly. A sound like coins.
+
+"*I wonder if they know*."
+
 ---
 
 She left them in the hall.
