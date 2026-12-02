@@ -780,3 +780,344 @@ Antho goes from Lv 90 to about 96, with Hollow ANSWERING and Gale COMMANDING. Wr
 - **Ch 36:** Colour comes back with the sun. WORLD NOTICE: THE EDGE OF THE WORLD IS A DOOR / "Mind the step." The Ferryman gives Ember back ("A love for a love... The rest isn't mine") and walks east to see mornings. Ilda and Maudie go into the pool together. Mal is whole. Roole walks down the white road, which ends in Mal's room, and knocks.
 - **Ch 37–38:** Ember is set in the Harrow hearth and calls Lex "smith". Seren takes dictation for Volume Three; the secret in Harrow blue is a drop of a Harrow woman's tears. Antho and Seraphine build a house by the door; their son ARION ("Ari") is born in August. Pim brings Hes's crown back and Lark puts it on her rag rabbit: "Yes." On the morning after Lantern Night: "You've got ash on your nose... Good morning, Lex."
 - **Epilogue:** Six years on. Lark (8) makes a thick-tinned lantern with YES cut in the base for Brannoc (71), who goes to the door to die. The Ferryman comes back to sit with him. Mattie's dust waits a yard inside the door: "There you are." Lark: "I want to make another one."
+
+---
+
+## 13. BOOKS FOUR AND FIVE — THE REWRITE (supersedes 11 and 12 wherever they differ)
+
+Books Four and Five are rewritten from Book Three's ending. Three changes drive the rewrite:
+1. **More game mechanics.** XP is shown in numbers, along with combat logs, quests, skills, crafting panels, boss panels and status effects. Leveling is a real engine of the plot. Aim for a panel or two in most chapters and a full status panel at every milestone.
+2. **Seren goes from hero to villain.** Book Four is her fall; Book Five she is the enemy. Her fall grows out of Books One to Three: Crowned blood (Hesper's line), eight years inside the Hollow, the memories she gave away, an old husband she fell in love with twice, and the Harrow rule she was raised on: *We break the ground. We never take the crown. We never let a moth in.* She breaks all three.
+3. **The secret: Vessels.** There is a way to bank experience the net can't give you, until the Ceiling can be broken.
+
+Everything in Books One to Three stands. Book Three's end state is the starting line.
+
+### 13.1 The leveling engine
+
+**XP is shown in numbers.** For example: `Level 97 — XP 3,920,000 / 7,400,000 (53%)`. Levels 90 and up cost millions. A mid-Tier IV fight gives tens of thousands of XP. A Crowned servant or iron-sworn gives 100–400k, and a boss or Delve core 1–3M. A CLAIMED core gives its XP to the claimer. A SHATTERED core gives ×5, but it hurts Mal and opens a shaft.
+
+| Level | XP to next |
+|---|---|
+| 97 | 7,400,000 |
+| 98 | 8,200,000 |
+| 99 | — **THE WALL** |
+
+**The Wall at 99.** Since Book Two there are no Ceilings and no Sanctions, except the last one. Tier V (Level 100, "Sovereign") was only ever reachable by a Root's yes, and the net has had no Root since Lex gave it away. So 99 is the end of the world.
+- Past 99 the panel reads `EXPERIENCE: WALL` and `Overflow: DISCARDED`.
+- Elric explains it in B4 Ch 3: "*Everything after ninety-nine goes into the dark, lad. Aurelian built the stair and kept the top step.*"
+- Every Tier IV fighter in the world is piling up against it, including Kestrel, Elowen (low 90s) and later Antho.
+
+**The secret: Vessels (the Listeners' jars).** Before the Lattice counted growth, the Listeners kept growth they could not yet use in **hollows**, which are jars of the seventh Well's kind.
+- **Hesper's jar.** At the Drinking, Hesper did not drink her share; she poured it into a clay jar sealed with blue wax. Her daughters carried it for nine hundred years and never opened it. "*Keep it for when someone needs room more than we do. Never for yourself. Never to keep someone.*" Wenna took the crown west but kept the jar. Seren finds it under the Harrow hearthstone in B4 Ch 5.
+- **Hollowcast Vessels.** Lex forges these in B4 Ch 9: an iron flask cast round a CLAIMED Delve core, which is a piece of Mal freely given. Each is bound to one person, and its grade is UNKNOWN. It catches overflow: every XP past the Wall goes into the Vessel instead of the dark.
+- **Untracked.** A Vessel is of the Wells, not the net, so it keeps filling in places the net can't see or count: the Outer Court (NOT OF THIS NET) and, in B5, under the freeze.
+- **Panel lines.** `→ VESSEL: 1,288,460 stored`, `Integrity 100%`, and `Release: requires a level that can hold it`.
+- **Overfilling.** A Vessel overfilled or struck hard can crack. Antho's cracks in B4 Ch 24 and bursts.
+
+**Three things you can do with a Vessel:**
+1. **SPEND.** Break the seal mid-fight and burn stored XP as raw power for one act. The rate is about 500,000 XP per jump in casting tier for one strike or one working, and the XP is gone. Lex's skill is **[Overforge]**; Antho's is **[Unlatch]**. It is a desperation move, used in several action scenes.
+2. **POUR.** Pour stored growth into a living person. For the young and Unbound, it means levels. For the very old and dying, it means *time*: they grow younger, a day for every few thousand XP. **This is how the Crowned began**: deathlessness is growth drunk and never spent. The Ferryman warns Seren of this (B4 Ch 10); Seraphine finds it in the Codex (B4 Ch 14).
+3. **RELEASE.** When the Wall breaks, the whole Vessel floods in at once. This is the payoff in B5 Ch 31 and Ch 34.
+
+**The Common curve (the payoff).** A Common class levels on the cheapest XP curve in the net: about 1/40 of a Unique's past 90, and about 450,000 XP per level past 100. When Lex refuses SOVEREIGN in B5 Ch 31 and becomes **SMITH, Common, Ceiling NONE**, his Vessel releases into the cheapest class in the world:
+- **Lex:** Lv 100 → 131.
+- **Antho** (DOORKEEPER, Common, B5 Ch 34): Lv 100 → 118.
+
+That's the joke and the point: the crown would have kept him at 100 forever, and the Common road has no top.
+
+**New abilities (tested in action scenes):**
+- **Lex:**
+  - [Overforge]: Vessel spend.
+  - [Black Heat]: fire without light, no reflection.
+  - [Room-Strike]: Hollow SPEAKING; makes room in gilt before it sets.
+  - [Sunder Seam]: Anvilsong finds the fault in a made thing.
+  - [Quench]: Tide; cools and remembers.
+  - [Worldforge Brand]: Lanternbrand's burning edge.
+  - B5: [Seven-Well Weld].
+- **Antho:**
+  - [Door-Step]: a Hollow Gate the length of a stride, repeatable.
+  - [Hinge]: Shade; stops any moving thing at its pivot.
+  - [Hush]: closes a hollow without killing it.
+  - [Downdraft]: Gale COMMANDING.
+  - [Unlatch]: Vessel spend.
+- **Wren:**
+  - [Mistwalk]: becomes mist and walks the glass road in B5.
+  - [Fog the Glass]: blinds Ysenne.
+  - [Gale Arrow].
+  - [First Breath]: B5.
+- **Hask:** [Fault-Finder], [Break] and [Hold the Gap].
+- **Seren (no panel until the Epilogue):**
+  - Radiance, light that is *given*: lantern-walls, relighting.
+  - Harrow blood that opens.
+  - Later, light that *takes*.
+
+**Panel kinds to use:**
+- Level-up.
+- Full status: stats are shown at milestones only.
+- Combat log, for example `IRON-SWORN ×3 defeated. +612,000 XP`.
+- Quests: MAIN QUEST: THE LAST THREAD; HIDDEN QUEST.
+- Achievements and titles.
+- Item created (crafting).
+- Boss panels with level and condition.
+- Status effects: GILDED, KEPT, PUSHED, DIMMED, NOT OF THIS NET.
+- Ally lost.
+- World notices.
+
+Keep panel lines at 44 characters or fewer.
+
+**Starting numbers (end of Book Three):**
+- **Lex:** WORLDFORGER Lv 97, XP 53%. MIG 124, AGI 90, VIT 138, INT 161, SPI 281, RES 150; Health 1,380, Mana 2,810. Attunement: Flame and Stone COMMANDING; Tide, Gale and Hollow ANSWERING; Shade and Radiance LISTENING.
+- **Antho:** THRESHOLD WARDEN Lv 90. Shade COMMANDING; Gale SPEAKING; Hollow LISTENING.
+- **Wren:** MISTWALKER Lv 66. Gale COMMANDING.
+- **Hask:** DELVEBREAKER Lv 88.
+
+**Level path:**
+
+| | Book Four | Book Five |
+|---|---|---|
+| Lex | 97 → 98 (Ch 2) → 99 (Ch 8, the Wall). Vessel from Ch 9. | Vessel about 9M at the start, about 19.6M by Ch 31. Released at Ch 31: SMITH Lv 131. |
+| Antho | 90 → 93 (Ch 4–13) → 96 (Ch 19). His Vessel is forged in Ch 10. In the Outer Court everything goes to it. | 96 → 99 by Ch 15. Vessel about 8M. Ch 34: DOORKEEPER Lv 118. |
+| Wren | 66 → 71 | 71 → 76 |
+
+### 13.2 Seren: from hero to villain
+
+**Who she is at the start of Book Four.** About fifty. A hedge-witch, unlatticed, never Kindled, with no panel. Since coming home from the Hollow she has listened to Radiance and taught it. She remembers only one memory of Arion: the Spire steps in the rain. She is falling in love with him again while he ages toward the end Mal's room gave him (about a year).
+
+**Book Four, the fall.**
+1. **Hero.**
+   - Ch 5: She finds Hesper's jar and gives it to her sons; it is how the Vessels begin.
+   - Ch 13: She saves Ashbourne with a lantern-wall in the gilt-storm.
+   - Ch 17: She stands in the glass and holds Ysenne off Lark.
+2. **Temptation.**
+   - Ch 10: The Ferryman warns her: "*Hes poured it in a jar instead of her mouth. Don't drink it, girl. That's how they started.*"
+   - Ch 14: Seraphine reads in the Codex that pouring growth into the ending is how the Nine began.
+   - Ch 15: Rhosyn tells her *why* the Crowned drank: their father was dying and they wanted more time with him.
+3. **First pour (Ch 18).** Arion breaks Ysenne's glass, it costs him months, and he is bedridden. That night Seren pours a thimble from Hesper's jar into him, and he wakes better. Her first lie: "*It's Mal's room.*"
+4. **The slide (Part Two, while the brothers are beyond the Veil, where one day there is ten in the world).**
+   - Arion grows younger by days.
+   - The jar empties.
+   - She goes to the Delves at night and SHATTERS cores into the jar (×5), so Mal is hurt. Antho feels it across the Veil.
+   - Wren and Ivy hunt "the Shatterer" (Ch 29). They suspect Kit and the Uncapped (a red herring), then find a barefoot print.
+5. **Exposed (Ch 31–32).**
+   - At tea, Oszric smells it: "*Hes's share. You've opened the jar, cousin.*"
+   - The brothers confront their mother. She says she'll stop. She doesn't.
+   - Arion asks her to let him go.
+6. **The Ferryman (Ch 33).**
+   - Seren fights the Ferryman with everything she's stolen, making Arion forty for an hour.
+   - Arion pours it back into the lantern in the window.
+   - Ember pays its love for Lex to give her back every memory, and Arion dies.
+   - Full memory and total loss. "Leave a light on." "Too late."
+7. **The fall (Epilogue, Ch 39).**
+   - At Mal's pool at night with the empty jar, she *drinks*: the Crowned's sin, from the Well that loved her ("*lamp-lady?*").
+   - Hask tries to stop her and she lays him down with light.
+   - WORLD NOTICE: THE SEVENTH WELL HAS BEEN DRUNK FROM.
+   - Her first panel: SEREN HARROW — THE ELEVENTH CROWN — "THE LANTERN QUEEN".
+   - At the edge, Oszric feels it: "*Cousin.*"
+
+**Book Five, the villain.**
+- **Who she is now: the Lantern Queen.** Deathless, with Radiance inverted: light that *takes*. Her lanterns Dim people the way Maelis's moths did; she let the moth in.
+- **Goal:** she will **rewrite who leaves**. The Root's forbidden Prerogative, REWRITE, changes the net's law. With the Root and enough growth she means to bring Arion back from the far shore and make a world where nobody she loves ever goes.
+- **What she needs:**
+  - the net's crown at the Heart, which needs a **Vey hand**: Lark, who is "*mine too*";
+  - growth to pay for the Rewrite: the brothers' Vessels, what she drank from Mal, and everyone's stored overflow.
+- **Allies and refusers:**
+  - Ysenne, the Glass Queen: Seren has promised to show her her own face.
+  - Oszric courts her, then refuses her. His keeping is her wish made gold, and he learns better first.
+- **Her course through the book:**
+  - Ch 19: she sits half-crowned and the net freezes: YOU ARE WHAT YOU ARE. Only Vessels still grow.
+  - Ch 27: she takes Lark.
+  - Ch 30: at the Heart, Lark says No.
+  - Ch 31: Lex refuses SOVEREIGN, the Wall breaks, the Vessels release, and the brothers fight their mother.
+  - She sees herself in the TOO LATE lantern: she has become Oszric. The Rewrite fails, because a Root cannot be taken, only given.
+- **Ending (Ch 36).** She pours back everything she drank. Mal grows big enough to take the dead. Mortal and spent, at the door, she asks the Doorkeeper, her son: "*May I come in?*" Antho: "*Yes. Mind the step.*" She goes through to Arion. The Ferryman: "*Now you're on my list.*"
+
+### 13.3 Book Four chapter plan (rewrite)
+
+The timeline is as in 11.4: end of winter to Lantern Night, Lark's first birthday. One day in the Court is ten days in the world. There are 40 files, Prologue to Epilogue.
+
+The book needs to stay around 205–212k words so the 6 x 9 interior stays at or below about 805 pages. KDP's maximum for this book's print options is 812.
+
+- **Prologue: The Thorn-Crowned.** As before, plus Oszric: "*Hes never drank her share. Somebody still has it.*"
+
+**PART ONE: THE LAST THREAD**
+1. **The Bell That Rang Flat** (Lex).
+   - The thaw and Lark. Full status panel, Lv 97.
+   - A Wild Delve breaks open on the green: a quick fight.
+   - Roole's raven: gold sheep.
+2. **Gilt** (Lex). The western edge.
+   - A gilded hawk-flock fight; Lv 98.
+   - Col Ashby: KEPT.
+   - Rose: HES?
+3. **The First Knot** (Lex). Elric:
+   - the last thread, Caddoc and the Key;
+   - **the Wall at 99**;
+   - the crown in the road;
+   - "Ask your mother where it went."
+4. **The Kept** (Antho). Orrin and Bet Dale. Lv 91.
+5. **The Harrow Songs** (Seren).
+   - Courting Arion.
+   - The forbidden verses.
+   - **Hesper's jar** under the Harrow hearthstone. Old Mag: never open it.
+   - Seren brings it to her sons.
+6. **Glass** (Wren). Ysenne at the night-window, and a reflection fight: [Fog the Glass]. Hornlight.
+7. **The Council of Lanterns** (Lex).
+   - MAIN QUEST: THE LAST THREAD.
+   - Seraphine: it's a Listener's jar.
+   - Ysenne in the mirrors.
+   - The need: a claimed core.
+8. **The Undercroft** (Lex). **New action, a Delve crawl:**
+   - Lex, Antho, Wren, Hask and Kit go in to CLAIM a core.
+   - Floors and a boss: the Unfinished Knight.
+   - Lex hits **99**: THE WALL, OVERFLOW DISCARDED. He watches 1.1M XP vanish.
+9. **Iron in the Deep** (Lex).
+   - The Coldwater mine; iron-sworn swarm.
+   - **Lex forges the first Hollowcast Vessel** in the deep: an item panel.
+   - The Vessel catches overflow for the first time.
+   - Caddoc's voice. Hask's arm.
+10. **The Ferryman's Fare** (Antho).
+    - Antho and Seren.
+    - Wenna's fare.
+    - "A love for a love."
+    - Warning about the jar.
+    - Antho's Vessel.
+11. **The Old Man's Year** (Arion). Letters for Lark, Ember, Seren's kiss. He sees her watching the jar.
+12. **Two Old Men** (Lex). Mal carries Arion down to Elric.
+13. **Gold Dust** (Wren).
+    - Orrin's gilt-storm on Ashbourne.
+    - **First SPEND: [Overforge].**
+    - Seren's lantern-wall.
+    - Old Mag refuses keeping. Brannoc's fingertips.
+    - Hollow SPEAKING.
+14. **Room to Breathe** (Seraphine).
+    - The Codex: jars, and "*never pour into the ending*".
+    - Seren goes quiet.
+    - Hush-cups.
+15. **The Rose** (Seren).
+    - Rhosyn: why the Nine drank (their father).
+    - Oszric's voice.
+16. **Midsummer Eve** (Lex). Preparations, Lex and Wren, Arion's goodbye. The panes go black.
+17. **The Night of Glass** (Wren). Big battle: Ysenne through every reflection. Seren holds the glass.
+18. **What the Old Man Did** (Arion). He breaks the glass and is bedridden. **Seren's first pour.**
+19. **The Crossing** (Lex).
+    - Blood on the glass.
+    - The flasks of room.
+    - The Veil. NOT OF THIS NET.
+    - "Welcome home, cousins."
+- **Interlude (file 20): Hesper's Jar.** The Drinking; Hesper pours instead of drinking. Wenna, thirty-two years ago, takes the crown west and keeps the jar.
+
+**PART TWO: THE GREY COUNTRY**
+
+21. **The White Road** (Antho).
+    - The panels fail; XP goes to the Vessels only.
+    - Gilded hounds.
+    - Pim's room.
+22. **The King Walks** (Wren). Oszric enters the world. Greyfall; Roole. A rearguard fight with Elowen.
+23. **The Gilded Girl** (Pim). Ilda.
+24. **The Glass Palace** (Lex).
+    - The brothers against their own reflections.
+    - Antho's Vessel cracks and bursts.
+    - Ysenne: "*Ask your mother what's in her jar.*"
+25. **The Last Pages** (Seren).
+    - Arion grows younger; the jar empties.
+    - She **shatters** the green's Delve core at night.
+26. **The Thorn Garden** (Antho). Rhosyn. Antho feels Mal hurt from across the Veil.
+27. **The Tenth Tower** (Lex). The crown says no.
+28. **The Iron Road** (Lex). Caddoc's thread: an iron-sworn battle. Rhosyn taken. The time reveal.
+29. **The Shatterer** (Wren).
+    - Wren and Ivy hunt the core-breaker.
+    - A fight with the Uncapped, who are innocent.
+    - A barefoot print.
+    - Oszric turns aside to Harrow.
+30. **The Crack** (Antho). The race back. Hask holds the gap and is gilded to the elbow.
+31. **Tea with the Gilded King** (Lex).
+    - Oszric smells the jar: "*You've opened it, cousin.*"
+    - Arion says No to keeping.
+32. **What the Jar Was For** (Antho). The brothers confront their mother. She promises to stop. Arion asks her to let him go.
+33. **A Love for a Love** (Seren).
+    - **Seren against the Ferryman.**
+    - Arion gives it back.
+    - Ember's price.
+    - Arion dies. "Too late."
+34. **Quiet** (Lex). No Ember. Seren silent at the window.
+35. **The Grey One** (Antho). Arion's ghost and Elric: "Beside."
+36. **Down** (Lex). Lantern Night: to the Knot. Caddoc, with an iron and Vessel fight.
+37. **The Last Turn** (Lex). Elric turns the Key. The Veil unwrites and the Key breaks.
+38. **Lantern Night** (Wren). The world's lanterns. Seren's window is dark. The brothers come home.
+- **Epilogue: The Eleventh Crown** (Seren). She drinks from Mal. WORLD NOTICE. The Lantern Queen's first panel. "*Cousin.*"
+
+### 13.4 Book Five chapter plan (rewrite)
+
+The timeline is as in 12: Midwinter to Midsummer dawn, then an Epilogue six years later. There are 40 files, and the book should run about 200–212k words.
+
+The core stays from 12: the grey edge, the dead at the rim, the door of seven Wells, the crown in the road, Rhosyn, Oszric's last no, Ember coming home. **Seren takes the claimant's role that Ysenne had**, with Ysenne as her ally.
+
+- **Prologue: The Lantern Queen** (Seren).
+  - The first night after drinking.
+  - Her panel.
+  - The plan: a Rewrite and a Vey hand.
+  - She sends her first taking-lanterns.
+  - "*Lark is mine too.*"
+
+**PART ONE: THE OPEN EDGE**
+1. **Good Morning** (Lex).
+   - Midwinter; a double grief.
+   - Lv 99 WALL; Vessel 9.04M.
+   - Mal is wounded.
+2. **The Dead at the Rim** (Antho).
+   - Mal is smaller and the dead can't come in.
+   - Hask is hurt.
+   - Antho's rage and love.
+3. **The Bread That Wouldn't Rise** (Lex). The grey. A fight with grey-gaunts at Westerling.
+4. **Seven Wells** (Lex). The council, the door plan, and the problem of Seren.
+5. **The King on the Green** (Lex). Oszric: "*Your mother asked me how keeping is done.*"
+6. **Mist on Glass** (Wren). Ysenne serves the Lantern Queen. "Your daughter is a key."
+7. **The Lanterns That Take** (Lex).
+   - **New action:** Dimmed lantern-bearers attack Ashbourne.
+   - Overforge.
+   - His mother across the green.
+8. **Ninety-Seven Years** (Lex).
+   - Old Mag dies.
+   - Seren offers to keep her; Mag refuses.
+   - Ember, a stranger in the Ferryman's lantern.
+9. **Tea for Two** (Oszric). Seren recruits the King, and he hesitates.
+10. **The First Breath** (Wren). Gale and storm. Wren gets a Vessel.
+11. **The Stones Look Back** (Lex). Ysenne opens the Stones; Seren walks the threads.
+12. **The Hinge** (Antho). Antho goes alone to his mother. Shade COMMANDING; Lv 97.
+13. **One Thousand One Hundred and Thirteen** (Lex). Radiance learned from her old lesson: light you give away.
+14. **Back Down the White Road** (Pim).
+15. **The Rose Goes Home** (Seren's shadow; Rhosyn).
+    - Rhosyn pours back.
+    - Antho Lv 99: the Wall.
+16. **The Apple Tree** (Lex). Door materials.
+17. **What the King Kept** (Oszric). He says no to Seren.
+18. **The Lantern Line** (Wren). The battle of the grey front.
+19. **The Empty Chair** (Lex). Seren sits half-crowned: THE NET IS STILL. Only Vessels grow. "*Bring me the child by Midsummer.*"
+- **Interlude (file 20): The Lantern** (Ember). With Arion on the far shore: "*She'll come. Tell her not yet.*"
+
+**PART TWO: THE SORCERER'S DAWN**
+
+21. **Still.** The freeze, with the Vessels as the only growth.
+22. **Rosie.**
+23. **The Iron of the Key.** The hinges.
+24. **Brannoc.**
+25. **Ilda.**
+26. **The Grey at Harrow.** Seren comes home to her own cottage.
+27. **The Reflections.** Seren takes Lark.
+28. **Through the Glass** (Wren).
+29. **The River** (Antho).
+30. **The Heart.** Lark says No.
+31. **A Hundred.**
+    - SOVEREIGN refused: SMITH, Common, Ceiling NONE.
+    - **Vessel release: Lv 100 → 131.**
+    - The brothers against their mother.
+    - The TOO LATE lantern.
+    - Ysenne: "There I am."
+    - THE NET BELONGS TO NO ONE.
+32. **The Lantern Road.**
+33. **The Forging of the Door.**
+34. **The Doorkeeper.** DOORKEEPER, Common: Lv 100 → 118.
+35. **The Last No** (Oszric).
+36. **Dawn.** Seren pours back and Mal is whole. "*May I come in?*" "*Yes. Mind the step.*"
+37. **The Book of What Is.**
+38. **Lantern Night.**
+- **Epilogue: A Forge, a Child, a Lantern.**
