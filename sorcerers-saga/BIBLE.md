@@ -1121,3 +1121,52 @@ The core stays from 12: the grey edge, the dead at the rim, the door of seven We
 37. **The Book of What Is.**
 38. **Lantern Night.**
 - **Epilogue: A Forge, a Child, a Lantern.**
+
+### 13.5 Book Four — as rewritten (end state for Book Five)
+
+**Layout.** About 240k words, 806 pages. The per-book `build.py` settings are 11/14.2 type, 0.75/0.7 in top and bottom margins, a 0.9/0.55 in gutter and outside margin, and no blank pages. Book Five can use the same layout.
+
+**Levels at the end of Book Four:**
+- **Lex:** WORLDFORGER Lv 99 (WALL). Vessel about 6.97M stored, with a dent where Caddoc's chain pressed it.
+  - Skills: Black Heat Expert 7, Sunder Seam Master 4, Room-Strike Journeyman, Overforge Novice.
+  - Attunements: Flame and Stone COMMANDING; Tide, Gale and Hollow SPEAKING; Radiance ANSWERING (from Ch 8, the Unkindled); Shade ANSWERING.
+- **Antho:** THRESHOLD WARDEN Lv 97. He poured 4.6M into himself in Ch 30 and went 93 → 96; the Key turning took him to 97.
+  - His Vessel (a core Mal gave by its own hand) is empty and was cracked in Ch 24; it has healed to 88% integrity.
+  - Skills: Door-Step, Hinge, Hush, Downdraft, Draught.
+  - He has called himself "Doorkeeper" out loud twice (the Sanction Court; to the reflection, "Open").
+- **Wren:** MISTWALKER Lv 71. Skills: Fog the Glass, Gale Arrow, Draught-Road. Four gold fingers.
+- **Elowen:** OATHBOUND Lv 99 (WALL); she has been throwing away her overflow since Midwinter.
+- **Hask:** gilded to the elbow. In Ch 39 Seren took the room Mal made in his lungs, so he breathes worse.
+
+**Vessels.**
+- Made by Lex from claimed deep cores (or a core Mal gives) plus crown-iron. The first was cast at the Coldwater pit-smithy (Ch 9), the second on Brannoc's anvil at the pool (Ch 14).
+- The crown-iron chip is used up; more needs Caddoc's iron, of which there are miles along the fallen thread and shards in the Knot.
+- Spend modes used so far:
+  - Overforge: Flame to BECOMING for one working, 500k (Ch 13).
+  - Room-Strike: ×20 iron-sworn, 600k (Ch 28).
+  - Contact Room-Strike on Caddoc's chain, 1M (Ch 36).
+  - Antho's uncontrolled burst, 604k (Ch 24).
+  - POUR into self below the Wall: Antho, 4.6M (Ch 30).
+
+**Seren's fall.**
+- She found Hesper's jar under the Harrow hearthstone (Ch 5). It holds the last clean cupful of the seventh Well: Malachi dipped it from the rim on the last night and Hesper never drank it.
+- She promised Arion not to pour (Ch 11), then poured a thimble a day from the night after the Night of Glass (Ch 18). Arion went from about 90 to about 50.
+- When the jar ran dry she shattered seven Delve cores, including the Ashbourne green and the Thistledown Sheepfold. That left seven open shafts and breaches of hungry Unfinished. Mal cried every time and asked for "the lamp-lady."
+- Old Mag knows (Ch 25). Wren found the barefoot prints and blue wax (Ch 31). Oszric smelled it on Arion and named it (Ch 29 and 32). Arion poured his tea out of the window (Ch 29).
+- Ch 33:
+  - Seren poured the whole hoard into Arion, who was forty-five for an hour.
+  - She pushed the Ferryman back to the threshold with a hard, *taking* light: "Not you. Not ever."
+  - Arion knelt and poured everything back down through the floor to Mal.
+  - Ember paid its love for Lex, Seren remembered all thirty-two years, and Arion died.
+- Ch 34: "It's like being given a house the same night it burns down." She keeps the empty jar on the table.
+- Epilogue (Ch 39):
+  - Nine days later she walked to the pool and took the room out of Hask's chest with light, leaving him asleep and breathing worse.
+  - She cupped her hands and drank twice. The pool shrank and the three lights dimmed.
+  - WORLD NOTICE: THE SEVENTH WELL HAS BEEN DRUNK FROM.
+  - Her first panel: SEREN HARROW — THE ELEVENTH CROWN — [The Lantern Queen], read as Tier V.
+  - Ivy woke screaming. The dead round the rim turned toward Seren.
+  - Oszric, on the road east: "Cousin. Welcome home."
+  - Hesper's empty jar was left on the rim of the pool.
+- Her motive (said to Hask): take the crown in the road at the Heart and REWRITE one law, *who leaves*, so she can bring Arion back and nobody she loves ever has to go. She knows the Root answers to a Vey hand. She hasn't said so yet; Book Five.
+
+**Everything else** follows 11.4. Elric turned the Key wearing Hesper's crown and went with the Veil. Caddoc nodded "Hesper's" and fell. The Key is in three pieces in Lex's basket with Hesper's crown ("one more no in it"). The TOO LATE lantern is in the west window. The kept walk east with Ilda first. The dead drift east to the pool. Ysenne leads Rhosyn on a chain. Oszric walks east with the gold cup and Mae's wire crown ("We go and see everyone"). Ember is the flame in the Ferryman's lantern.
