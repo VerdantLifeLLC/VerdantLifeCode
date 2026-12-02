@@ -71,7 +71,10 @@ BOOKS = {
         "title": "The Sorcerer's Crown",
         "number": "Book Four",
         "file": "The-Sorcerers-Crown",
-        "leading": 14.9,  # with the trims in ch21 and ch38: 810 pages
+        # the rewrite runs ~240k words: 11/14.2 type, 0.75/0.7 top/bottom = 806 pages
+        "leading": 14.2,
+        "size": 11.0,
+        "vmargins": (0.75, 0.7),
         "no_blanks": True,  # KDP upload: no blank pages anywhere
         # KDP wants a 0.875 in gutter for 701-828 pages; same text width as 0.85/0.6
         "margins": (0.9, 0.55),
@@ -556,10 +559,15 @@ def chapter_flowables(path, num, S, width):
 
 
 def build_pdf(key):
-    global BODY_LEAD, INSIDE, OUTSIDE
+    global BODY_LEAD, INSIDE, OUTSIDE, TOP, BOTTOM, BODY_SIZE
     book = BOOKS[key]
+    t = TRIMS[TRIM]
     BODY_LEAD = leading_for(book)
     INSIDE, OUTSIDE = [m * inch for m in margins_for(book)]
+    # optional 6x9-only overrides: body size and top/bottom margins
+    six = TRIM == "6x9"
+    BODY_SIZE = book.get("size", t["size"]) if six else t["size"]
+    TOP, BOTTOM = [m * inch for m in (book.get("vmargins", (t["top"], t["bottom"])) if six else (t["top"], t["bottom"]))]
     S = styles()
     width = PAGE_W - INSIDE - OUTSIDE
     files = sorted(glob.glob(os.path.join(HERE, key, "chapters", "*.md")))
