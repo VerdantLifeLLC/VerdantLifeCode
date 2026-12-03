@@ -435,12 +435,30 @@ Files 00–39. The Interlude (file 20) is unnumbered, so Part Two's printed chap
 - **Ch 38 (Wren):** Lantern Night, Lark's second birthday. The ILDA lantern from Pim. "You've got ash on your nose... Good morning, Lex."
 - **Epilogue (Lex):** Six years on. Lark (8) makes a lantern with YES on the base. Brannoc (71) dies at the door, holding it, and goes to Mattie. The Ferryman returns to sit with him. The door village has the Last House inn (Roole: THE DEAD DRINK FREE). Lex and Wren's second daughter is MATTIE (4).
 
-## Series end-state
-- **Lex:** SMITH, Common, Lv 100, Ceiling none. At the Forge and at Harrow with Wren, Lark and Mattie. Ember lives in the hearth and knows him again.
+## Series end-state (Books Four and Five as rewritten; see BIBLE 13.5–13.6)
+- **Lex:**
+  - SMITH, Common, Lv 131, Ceiling none. His Vessel is empty.
+  - At the Forge and at Harrow with Wren, Lark and Mattie.
+  - Ember lives in the hearth and knows him again; Lex writes Volume Three at Ember's dictation.
 - **Wren:** MISTWALKER. Her fingers are flesh; she relearned the bow with both hands.
-- **Lark:** apprentice smith. Makes lanterns. Holds Hes's crown, which has a yes in it.
-- **Antho:** DOORKEEPER, Common, Lv 100. Lives by the door at the end of the road with Seraphine and Ari.
-- **Seren:** at Harrow with the TOO LATE / STILL HERE lantern and Wenna's lamp.
+- **Lark:**
+  - Apprentice smith; makes lanterns.
+  - Holds Hes's crown, which has a yes in it.
+  - Says yes to things now.
+- **Antho:**
+  - DOORKEEPER, Common, Lv 118 (Vessel RELEASE 3,611,400 in Ch 34). Skill: [Mind the Step].
+  - Lives by the door at the end of the road with Seraphine and Ari.
+- **Seren:**
+  - Through the door with Arion (Ch 36). She poured the Eleventh Crown back into Mal and gave herself to fill the seven shafts she broke.
+  - Wenna's lamp, lit with Lex's lent light, stays on the door-step.
+  - The blue-door cottage is empty. The horn lantern reads TOO LATE / GOOD MORNING.
 - **Rhosyn:** mortal, at Mal's pool with Pim and Ivy, growing roses.
-- **Gone:** Old Mag, Ada Fell, Bet Dale, Ysenne, Oszric, Orrin, the nine thousand, and (in the epilogue) Brannoc.
-- **The world:** The net belongs to no one and asks rather than takes. The crown is a latch. The edge of the world is a door into Mal's room, and Mal is whole. The Ferryman has retired.
+- **Gone:**
+  - Old Mag, Ada Fell, Bet Dale, Ysenne, Oszric, Orrin and the nine thousand.
+  - Seren.
+  - In the epilogue, Brannoc.
+- **The world:**
+  - The net belongs to no one and asks rather than takes.
+  - The crown is a latch.
+  - The edge of the world is a door into Mal's room, and Mal is whole.
+  - The Ferryman has retired.

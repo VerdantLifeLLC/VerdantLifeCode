@@ -819,9 +819,9 @@ Everything in Books One to Three stands. Book Three's end state is the starting 
 2. **POUR.** Pour stored growth into a living person. For the young and Unbound, it means levels. For the very old and dying, it means *time*: they grow younger, a day for every few thousand XP. **This is how the Crowned began**: deathlessness is growth drunk and never spent. The Ferryman warns Seren of this (B4 Ch 10); Seraphine finds it in the Codex (B4 Ch 14).
 3. **RELEASE.** When the Wall breaks, the whole Vessel floods in at once. This is the payoff in B5 Ch 31 and Ch 34.
 
-**The Common curve (the payoff).** A Common class levels on the cheapest XP curve in the net: about 1/40 of a Unique's past 90, and about 450,000 XP per level past 100. When Lex refuses SOVEREIGN in B5 Ch 31 and becomes **SMITH, Common, Ceiling NONE**, his Vessel releases into the cheapest class in the world:
-- **Lex:** Lv 100 → 131.
-- **Antho** (DOORKEEPER, Common, B5 Ch 34): Lv 100 → 118.
+**The Common curve (the payoff).** A Common class levels on the cheapest XP curve in the net: about 1/40 of a Unique's past 90, and a flat 200,000 XP per level past 100 (3 free points a level). When Lex refuses SOVEREIGN in B5 Ch 31 and becomes **SMITH, Common, Ceiling NONE**, his Vessel releases into the cheapest class in the world:
+- **Lex:** Lv 100 → 131 (RELEASE 6,204,000).
+- **Antho** (DOORKEEPER, Common, B5 Ch 34): Lv 100 → 118 (RELEASE 3,611,400).
 
 That's the joke and the point: the crown would have kept him at 100 forever, and the Common road has no top.
 
@@ -1170,3 +1170,43 @@ The core stays from 12: the grey edge, the dead at the rim, the door of seven We
 - Her motive (said to Hask): take the crown in the road at the Heart and REWRITE one law, *who leaves*, so she can bring Arion back and nobody she loves ever has to go. She knows the Root answers to a Vey hand. She hasn't said so yet; Book Five.
 
 **Everything else** follows 11.4. Elric turned the Key wearing Hesper's crown and went with the Veil. Caddoc nodded "Hesper's" and fell. The Key is in three pieces in Lex's basket with Hesper's crown ("one more no in it"). The TOO LATE lantern is in the west window. The kept walk east with Ilda first. The dead drift east to the pool. Ysenne leads Rhosyn on a chain. Oszric walks east with the gold cup and Mae's wire crown ("We go and see everyone"). Ember is the flame in the Ferryman's lantern.
+
+### 13.6 Book Five — as rewritten (series end state)
+
+**Layout.** About 191k words, 704 pages. The `build.py` settings are a 0.9/0.55 in gutter and outside margin (KDP's 701–828-page rule) and no blank pages, with default type.
+
+**Seren's arc in Book Five:**
+- **Villain, Ch 0–29.**
+  - She is the Lantern Queen. Her taking-lanterns make people sit down, smile and never get up (the Dimmed).
+  - Ysenne serves her and opens the Stones (Ch 6, 11), and Oszric is courted in the ruined chapel (Ch 9).
+  - From the Heart she says "bring the child by Midsummer" (Ch 19), and she takes Lark from the mill-pond with warm hands (Ch 27–28).
+- **The Heart, Ch 30–31.**
+  - The net asks, and Lark says No.
+  - Seren drains Lex's Vessel, but it does not take: SMITH, Common, Lv 131.
+  - Antho spends 3.4M on [Unlatch] to open a door onto the river. Ember gives her Arion's message, "not yet."
+  - The crown is unmade into a latch. She sees herself ("I'm the moth") and cries.
+- **After, Ch 32–33.**
+  - She comes home in the Ferryman's boat. She can no longer give: her light only takes.
+  - She walks first into the grey and leaves no road.
+  - At the forging (Ch 33) she holds Wenna's lamp while Lex lends it light (RADIANCE — COMMANDING, "Drawn by bearer: 0"). It is the first time she holds a light without taking it.
+  - Her tear finishes the Harrow blue. The secret ingredient is a Harrow woman's tears, now told out loud.
+- **The door, Ch 36.**
+  - She pours back the Eleventh Crown (RETURNING → MALACHI) and becomes MORTAL. Ferryman: "Now you're on my list." "Good."
+  - She gives herself to fill the seven shafts she broke ("I took seven, love. I'll give seven back"). Mal: "you came back."
+  - "May I come in?" / "Yes. Mind the step."
+  - She leaves the lit lamp on the step "for someone coming home in the dark." Arion, a yard inside: "Good morning, Seren."
+- **After, Ch 37–Epilogue.**
+  - Lex takes Ember's dictation (Volume Three). Wren gives Hes's crown to Lark ("Yes").
+  - The horn lantern now reads TOO LATE / GOOD MORNING, both lines in Lex's hand.
+  - Antho sings the Lantern Song flat on the high note, the way his mother did.
+  - Wenna's lamp burns on the door-step for six years and lights Lark's YES lantern.
+  - Lark to Brannoc: "Tell Gan I said yes."
+
+**Mechanics payoffs:**
+- **Antho, Ch 15:** Lv 99 at the Wall, with Vessel 1.24M.
+- **Antho, Ch 31:** spends 3.4M on Unlatch, leaving 212,600.
+- **Antho, Ch 34:** the threshold pours overflow into his Vessel, up to 3,611,400.
+  - The latch, beaten from the crown, gives the Wall a door.
+  - SOVEREIGN is declined; he becomes DOORKEEPER, Common, Lv 100.
+  - RELEASE takes him to Lv 118 (+54 points). New skill: [Mind the Step].
+- **Lex:** SMITH, Common, Lv 131 (Ch 31 RELEASE 6,204,000).

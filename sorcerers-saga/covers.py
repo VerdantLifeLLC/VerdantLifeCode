@@ -117,18 +117,19 @@ BOOKS = {
         "kdp_width_7x10": 16.022,   # KDP asked 16.027 at 738 pages; 736 pages now
         "pre": "THE SORCERER'S", "main": "CROWN", "number": "BOOK FOUR",
         "sky": ("#06060a", "#15131b", "#2e2617"), "glow": "#ffd27a", "accent": "#f1d68f",
-        "tagline": "Somebody has to say no.",
+        "tagline": "The Harrows never take the crown.",
         "blurb": [
-            "One thread of the old net is left: the grey Veil at the edge of the world. And it is failing. "
-            "Behind it, the Crowned are waking, nine hundred years asleep in the grey country, and the kindest "
-            "of them is the most dangerous of all.",
-            "Oszric the Gilded King loves everyone. He only wants them safe. Everything he touches turns to "
-            "gold: stopped, kept, forever, with the eyes still moving. And he has walked out into the world "
-            "with his hands open.",
-            "Lex Vey is a father now, and his own father is running out of time. To keep the world from being "
-            "kept, two brothers must cross into a country where one day costs ten at home, find the Key at "
-            "the bottom of everything, and decide who will make its last turn.",
-            "Because whoever turns it goes with what it unwrites.",
+            "Every fighter in Caldor has hit the same wall: Level 99. With no Root left in the net there is "
+            "no Tier V, and every point of experience past the top step pours away into the dark. Then Lex Vey "
+            "forges the Listeners' oldest secret back into the world: a Hollowcast Vessel, an iron flask that "
+            "stores the growth the net throws away, until a ceiling can be broken.",
+            "His mother has found a secret of her own. Under the Harrow hearthstone, sealed in blue wax for "
+            "nine hundred years, lies the last clean cup of the seventh Well. Poured into a dying man, it gives "
+            "him back his years. Poured into a grieving woman, it gives her a reason to take more.",
+            "Behind the failing Veil the Crowned are waking, and the Gilded King has walked into the world "
+            "with his hands open, turning everything he loves to gold. Lex and Antho must cross into a country "
+            "where one day costs ten at home, while the woman who raised them breaks the ground beneath them.",
+            "The Harrows break the ground. They never take the crown. Until one of them does.",
         ],
         "kicker": "The Lattice Chronicles continue.",
     },
@@ -138,18 +139,16 @@ BOOKS = {
         "sky": ("#070c22", "#2c2d55", "#d9895a"), "glow": "#ffcf8a", "accent": "#f3d9a0",
         "tagline": "Somebody has to open the door.",
         "blurb": [
-            "The Veil has fallen, and the edge of the world is open. Out of the grey country a stillness is "
-            "coming east, a mile a day. Bread won't rise. Cuts won't close. Snow lies like snow in a painting, "
-            "and nothing makes a sound.",
-            "At the heart of the net, in the chair where the Root once sat, the Glass Queen holds every thread "
-            "of it still. She has never told a lie. She has never once seen her own face. And she has a single "
-            "demand: bring her the smith's small daughter by Midsummer, or she lets go and the grey takes "
-            "everything.",
-            "Lex Vey has a Key in three pieces, a cracked Stone, a blooming apple tree, a bell, a pot of blue "
-            "paint, and a note in a dead man's hand: let him make a door. A gold king is sitting on the village "
-            "green, asking how everyone's grandmother died.",
-            "The last book of the Lattice Chronicles. Some things are kept. Some things are finished. And "
-            "a door needs all seven Wells.",
+            "The Veil has fallen and the edge of the world is open. A stillness is coming east, a mile a day. "
+            "Bread won't rise. Snow lies like snow in a painting. And in every window in Caldor, beautiful new "
+            "lanterns are burning that make people sit down, and smile, and never get up.",
+            "They are hers. Seren Harrow drank from the seventh Well and became the Lantern Queen, the Eleventh "
+            "Crown, and she means to rewrite one law: who leaves. For that she needs a Vey hand on the crown at "
+            "the Heart of the net. She has asked for her granddaughter by Midsummer.",
+            "Lex Vey is stuck at Level 99 with seven million experience banked in a dented iron flask, waiting for "
+            "a ceiling that may never break. He has a Key in three pieces, a pot of blue paint that isn't quite "
+            "right, and a note in his dead father's hand: let him make a door.",
+            "To save the world, he will have to fight his mother. To save her, he will have to let her go.",
         ],
         "kicker": "The final book of the Lattice Chronicles.",
     },

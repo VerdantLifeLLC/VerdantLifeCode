@@ -95,6 +95,9 @@ BOOKS = {
         "dedication": "For everyone who kept a window,\nand for everyone who opened the door.",
         "epigraph": ("And if you go walking where I can't see,\nLeave a light in the window, love, and come home to me.",
                      "The Lantern Song"),
+        "no_blanks": True,  # KDP upload: no blank pages anywhere
+        # 701-828 pages needs a 0.875 in gutter (same text width as 0.85/0.6)
+        "margins": (0.9, 0.55),
         "end": "THE END",  # final book: no "story continues" page
         "next": "Here ends %s.<br/><i>Thank you for leaving a light on.</i>",
     },
